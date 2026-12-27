@@ -92,7 +92,7 @@ The served PDF matches the uploaded file byte-for-byte. Its wording, figures, ta
 
 - Ramesh: `+91 98401 08472`, `tel:+919840108472`, `https://wa.me/919840108472`
 - Office: `+91 93846 76700`, `tel:+919384676700`, `https://wa.me/919384676700`
-- Email: `ramesh_royal79@yahoo.com`
+- Email: `Srguesthouse2025@gmail.com`
 
 `js/whatsapp.js` supplies the shared two-recipient dialog. Every general or branch enquiry offers Ramesh and Office WhatsApp. Messages open for customer review and are never sent automatically. Accommodation is never reserved automatically.
 
