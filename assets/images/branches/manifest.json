@@ -1,0 +1,486 @@
+{
+  "quality": "WebP quality 94, method 6; no upscaling; originals copied byte-for-byte",
+  "branches": {
+    "sri-krishna-nagar": {
+      "exterior": {
+        "source_filename": "image(29).png",
+        "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-exterior-original.png",
+        "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-exterior.webp",
+        "width": 1280,
+        "height": 960,
+        "sha256": "33795c01b5f7406e526dfc7f432290310edaa6de1db63be9e5c3e574fb18d3bc",
+        "variants": [
+          {
+            "width": 640,
+            "height": 480,
+            "file": "sri-krishna-nagar-exterior-640.webp"
+          },
+          {
+            "width": 960,
+            "height": 720,
+            "file": "sri-krishna-nagar-exterior-960.webp"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.57 PM.jpeg",
+          "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-01-original.jpg",
+          "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-01.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "6e1b8c746c1ed2aef769bbd490f082affcadc1b407fe37eb801d3433cc32432e",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "sri-krishna-nagar-01-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "sri-krishna-nagar-01-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.58 PM (1).jpeg",
+          "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-02-original.jpg",
+          "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-02.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "f4d999a7584da38d771e2894a325bf2483b06312a1af9e76ad7de4b29a7ab153",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "sri-krishna-nagar-02-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "sri-krishna-nagar-02-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.58 PM (2).jpeg",
+          "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-03-original.jpg",
+          "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-03.webp",
+          "width": 960,
+          "height": 1280,
+          "sha256": "7cee22a2578b07eb9443acf77ac6d799920b8fc5013d429af2bcfbe92cba5806",
+          "variants": [
+            {
+              "width": 640,
+              "height": 853,
+              "file": "sri-krishna-nagar-03-640.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.58 PM.jpeg",
+          "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-04-original.jpg",
+          "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-04.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "1bf47b6b9669874104f8ca7804387444688127d75d5ccd6587717beb1c9fb368",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "sri-krishna-nagar-04-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "sri-krishna-nagar-04-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.57 PM (3).jpeg",
+          "original": "assets/images/branches/sri-krishna-nagar/originals/sri-krishna-nagar-05-original.jpg",
+          "display": "assets/images/branches/sri-krishna-nagar/sri-krishna-nagar-05.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "c25ad8c855e33ba44937a38e413dee64618a4ba09ca087df8b3651de0d6c9817",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "sri-krishna-nagar-05-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "sri-krishna-nagar-05-960.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "sekaran-nagar": {
+      "exterior": {
+        "source_filename": "image(30).png",
+        "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-exterior-original.png",
+        "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-exterior.webp",
+        "width": 1280,
+        "height": 720,
+        "sha256": "09dba291b20525ffad2609700f05cb2b9456d511a8d200d68808c7166fd031ce",
+        "variants": [
+          {
+            "width": 640,
+            "height": 360,
+            "file": "sekaran-nagar-exterior-640.webp"
+          },
+          {
+            "width": 960,
+            "height": 540,
+            "file": "sekaran-nagar-exterior-960.webp"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.23.33 PM.jpeg",
+          "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-01-original.jpg",
+          "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-01.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "ac21b0a0e0bd7044f6cf1b4b09c9e6bd39051a1748aa3e2e4279de6b94d89367",
+          "variants": [
+            {
+              "width": 640,
+              "height": 360,
+              "file": "sekaran-nagar-01-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 540,
+              "file": "sekaran-nagar-01-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.23.34 PM (1).jpeg",
+          "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-02-original.jpg",
+          "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-02.webp",
+          "width": 720,
+          "height": 1280,
+          "sha256": "d28d339e1cbdb212997dbc7392aa4946be5ffa0c4056e2c45b9ad2649403f614",
+          "variants": [
+            {
+              "width": 640,
+              "height": 1138,
+              "file": "sekaran-nagar-02-640.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.23.34 PM (2).jpeg",
+          "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-03-original.jpg",
+          "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-03.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "e996bdb58bf0c8d7a7ce8807871a06752fc298049dc40db956cf5d3425032772",
+          "variants": [
+            {
+              "width": 640,
+              "height": 360,
+              "file": "sekaran-nagar-03-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 540,
+              "file": "sekaran-nagar-03-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.23.34 PM.jpeg",
+          "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-04-original.jpg",
+          "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-04.webp",
+          "width": 1280,
+          "height": 720,
+          "sha256": "781b2ada343bcf03adc05c331f4efb3a43c5ee6ad58793b49f4ba364a22f0c31",
+          "variants": [
+            {
+              "width": 640,
+              "height": 360,
+              "file": "sekaran-nagar-04-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 540,
+              "file": "sekaran-nagar-04-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.23.35 PM.jpeg",
+          "original": "assets/images/branches/sekaran-nagar/originals/sekaran-nagar-05-original.jpg",
+          "display": "assets/images/branches/sekaran-nagar/sekaran-nagar-05.webp",
+          "width": 720,
+          "height": 1280,
+          "sha256": "87976f93e904ee2e68f9e267f6b5d1167e58b1189ae8b96e83b48eb5f24e770d",
+          "variants": [
+            {
+              "width": 640,
+              "height": 1138,
+              "file": "sekaran-nagar-05-640.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "siruseri-nagar": {
+      "exterior": {
+        "source_filename": "image(31).png",
+        "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-exterior-original.png",
+        "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-exterior.webp",
+        "width": 1280,
+        "height": 960,
+        "sha256": "fcefc7f4d2c23af0b3ee495b1c78050924fcc8784658e8e3986a813ccbcfa3e3",
+        "variants": [
+          {
+            "width": 640,
+            "height": 480,
+            "file": "siruseri-nagar-exterior-640.webp"
+          },
+          {
+            "width": 960,
+            "height": 720,
+            "file": "siruseri-nagar-exterior-960.webp"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.24 PM (1).jpeg",
+          "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-01-original.jpg",
+          "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-01.webp",
+          "width": 1024,
+          "height": 768,
+          "sha256": "d474e709f2f41a0adc04d02dc1a3ea9bf90df6f82b876cdad7e903f8a886b83f",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "siruseri-nagar-01-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "siruseri-nagar-01-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.24 PM.jpeg",
+          "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-02-original.jpg",
+          "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-02.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "06ffe90612af18912bc053856c17334ad01cd1fa24b138c9ef36bdc698f1320b",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "siruseri-nagar-02-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "siruseri-nagar-02-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.25 PM (3).jpeg",
+          "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-03-original.jpg",
+          "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-03.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "f4a62f96eac4165923b1245eb923c3d8e792a284b589d88943b266357f5b5381",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "siruseri-nagar-03-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "siruseri-nagar-03-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.26 PM (1).jpeg",
+          "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-04-original.jpg",
+          "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-04.webp",
+          "width": 1024,
+          "height": 768,
+          "sha256": "3000f7e11ca8dcc17d1c424b0011ac8a64261d6d0a5dce39743b824740cef298",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "siruseri-nagar-04-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "siruseri-nagar-04-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.22.26 PM.jpeg",
+          "original": "assets/images/branches/siruseri-nagar/originals/siruseri-nagar-05-original.jpg",
+          "display": "assets/images/branches/siruseri-nagar/siruseri-nagar-05.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "bb6245fd063d381b33078a84595a7b6a0a724f2e29194e6be1f179cad3c63b5b",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "siruseri-nagar-05-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "siruseri-nagar-05-960.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "keelpattur": {
+      "exterior": {
+        "source_filename": "image(32).png",
+        "original": "assets/images/branches/keelpattur/originals/keelpattur-exterior-original.png",
+        "display": "assets/images/branches/keelpattur/keelpattur-exterior.webp",
+        "width": 1024,
+        "height": 768,
+        "sha256": "36c69535704d8f4b5a75352423d455d373758b44c2b7bd486cd16aae561a8b66",
+        "variants": [
+          {
+            "width": 640,
+            "height": 480,
+            "file": "keelpattur-exterior-640.webp"
+          },
+          {
+            "width": 960,
+            "height": 720,
+            "file": "keelpattur-exterior-960.webp"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.21.42 PM.jpeg",
+          "original": "assets/images/branches/keelpattur/originals/keelpattur-01-original.jpg",
+          "display": "assets/images/branches/keelpattur/keelpattur-01.webp",
+          "width": 1024,
+          "height": 768,
+          "sha256": "fc670ef517415b09af0f9674359f4d6fe64e095896a04dc8cf64d14ed83bb96d",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "keelpattur-01-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "keelpattur-01-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.21.43 PM (1).jpeg",
+          "original": "assets/images/branches/keelpattur/originals/keelpattur-02-original.jpg",
+          "display": "assets/images/branches/keelpattur/keelpattur-02.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "672898df55d09b05497a16f3967a8725b17806791ed29f2bb36917c5947594b4",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "keelpattur-02-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "keelpattur-02-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.21.42 PM (1).jpeg",
+          "original": "assets/images/branches/keelpattur/originals/keelpattur-03-original.jpg",
+          "display": "assets/images/branches/keelpattur/keelpattur-03.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "1052e12eb65b6690bf03d99e800b7bfcc50c3efbfe22824156f08ecb2196704d",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "keelpattur-03-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "keelpattur-03-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.21.44 PM (1).jpeg",
+          "original": "assets/images/branches/keelpattur/originals/keelpattur-04-original.jpg",
+          "display": "assets/images/branches/keelpattur/keelpattur-04.webp",
+          "width": 1024,
+          "height": 768,
+          "sha256": "eeb58ad1d13e36e0e40db84bd98b2be7023307eb881fd006fa85caecda9b54e6",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "keelpattur-04-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "keelpattur-04-960.webp"
+            }
+          ]
+        },
+        {
+          "source_filename": "WhatsApp Image 2026-12-25 at 4.21.44 PM.jpeg",
+          "original": "assets/images/branches/keelpattur/originals/keelpattur-05-original.jpg",
+          "display": "assets/images/branches/keelpattur/keelpattur-05.webp",
+          "width": 1280,
+          "height": 960,
+          "sha256": "a69b13381dc4420fe32506e378e64855d158e65afa115c9351161bdfa30f97eb",
+          "variants": [
+            {
+              "width": 640,
+              "height": 480,
+              "file": "keelpattur-05-640.webp"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "file": "keelpattur-05-960.webp"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
